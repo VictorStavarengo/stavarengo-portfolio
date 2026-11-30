@@ -28,6 +28,15 @@ export const skillGroups: SkillGroup[] = [
     skills: ["Git & GitHub", "VS Code", "Excel intermediário"],
   },
   {
+    label: "hardware & software",
+    skills: [
+      "Montagem e manutenção de PCs",
+      "Instalação de sistemas (Windows, Linux)",
+      "Suporte técnico & redes",
+      "Pacote Office (Word, PowerPoint, Outlook)",
+    ],
+  },
+  {
     label: "e-commerce",
     skills: [
       "Gestão de marketplaces (Shopee, Mercado Livre, Amazon)",
