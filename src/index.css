@@ -1055,6 +1055,28 @@ main > .about:first-child {
   max-width: 46ch;
 }
 
+.panel-outcome {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-strong);
+  max-width: 46ch;
+  padding-left: 12px;
+  border-left: 2px solid var(--wood);
+}
+
+.panel-outcome span {
+  color: var(--wood-deep);
+}
+
+.panel-demo-note {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 46ch;
+}
+
 .panel-stack {
   list-style: none;
   display: flex;

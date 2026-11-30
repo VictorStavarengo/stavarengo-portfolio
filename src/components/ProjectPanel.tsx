@@ -88,11 +88,19 @@ export default function ProjectPanel({ project, onClose }: Props) {
               </h2>
               <p className="panel-desc">{project.description}</p>
 
+              <p className="panel-outcome">
+                <span aria-hidden>→</span> {project.outcome}
+              </p>
+
               <ul className="panel-stack">
                 {project.stack.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+
+              {project.demoNote ? (
+                <p className="panel-demo-note">{project.demoNote}</p>
+              ) : null}
 
               <div className="panel-foot">
                 {project.url ? (

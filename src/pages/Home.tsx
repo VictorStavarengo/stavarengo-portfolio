@@ -57,12 +57,14 @@ export default function Home() {
               interfaces simples, rápidas e com personalidade.
             </p>
             <p className="about-text">
-              Trabalho com React e TypeScript cuidando do detalhe visual e do
-              comportamento: layout, animação, acessibilidade e performance. No
-              back-end, meu ponto forte é o{" "}
-              <span className="no-break">FastAPI</span>: APIs, webhooks
-              assinados e dados em tempo real, como no Pulso. Os projetos deste
-              portfólio mostram esse trabalho na prática.
+              Minha trajetória começou no{" "}
+              <span className="no-break">e-commerce</span>: atendimento a
+              compradores, gestão de anúncios em marketplaces e automação de
+              rotinas manuais com Python. Essa vivência real é o que trago pra
+              programação — no front-end com React e TypeScript, cuidando de
+              layout, animação, acessibilidade e performance; no back-end, o
+              ponto forte é o <span className="no-break">FastAPI</span>, com
+              APIs, webhooks assinados e dados em tempo real, como no Pulso.
             </p>
             <ul className="about-stack">
               {tools.map((tool) => (
